@@ -1,10 +1,9 @@
 # VaZi - Online Apparel Store Website
-//Testing Github Sync
 **A modern, single-page website framework for VaZi clothing company**
 
 ---
 
-## 📋 Table of Contents
+Table of Contents
 - [Project Overview](#project-overview)
 - [Problem-Solving Approach](#problem-solving-approach)
 - [File Structure](#file-structure)
@@ -15,7 +14,7 @@
 
 ---
 
-## 🎯 Project Overview
+ Project Overview
 
 VaZi is a single-page web application showcasing an online clothing store. The site features:
 - **Smooth scroll navigation** between sections (no page reloads)
@@ -33,7 +32,7 @@ The website uses an **Editorial Minimalism meets Modern Brutalism** aesthetic:
 
 ---
 
-## 🧠 Problem-Solving Approach
+ Problem-Solving Approach
 
 ### Challenge 1: Single-Page Navigation Without Page Jumps
 
@@ -110,7 +109,7 @@ CSS variables → Change 1 place → Updates everywhere
 
 ---
 
-## 📁 File Structure
+ File Structure
 
 ```
 vazi-website/
@@ -143,7 +142,7 @@ vazi-website/
 
 ---
 
-## 🚀 Getting Started
+ Getting Started
 
 ### Prerequisites
 - Any modern web browser (Chrome, Firefox, Safari, Edge)
@@ -174,7 +173,7 @@ vazi-website/
 
 ---
 
-## 👥 Collaborator Guide
+ Collaborator Guide
 
 ### For Profile Editors (Non-Technical)
 
@@ -282,7 +281,7 @@ Same process as above, but:
 
 ---
 
-## 🎨 Customization Guide
+ Customization Guide
 
 ### Changing Theme Colors
 
@@ -339,7 +338,7 @@ Key layout sections in `styles.css`:
 
 ---
 
-## 🔧 Technical Documentation
+ Technical Documentation
 
 ### Navigation System
 
@@ -437,7 +436,7 @@ Elements start hidden (`opacity: 0`) and become visible when scrolled into view.
 
 ---
 
-## 🐛 Troubleshooting
+ Troubleshooting
 
 ### Common Issues
 
@@ -466,7 +465,7 @@ Elements start hidden (`opacity: 0`) and become visible when scrolled into view.
 
 ---
 
-## 📝 Version Control
+ Version Control
 
 ### Recommended Git Workflow
 
@@ -501,7 +500,7 @@ git push origin profile/director-3
 
 ---
 
-## 📞 Support
+ Support
 
 ### For Questions or Help
 
@@ -519,7 +518,7 @@ git push origin profile/director-3
 
 ---
 
-## 📄 License
+ License
 
 Copyright © 2026 VaZi. All rights reserved.
 
