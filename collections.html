@@ -1,0 +1,403 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>VaZi Luxury | Nairobi</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700;800&family=Work+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+--gold:#ff3366;
+--purple:#f5f5f5;
+--white:#ffffff;
+}
+*{margin:0;padding:0;box-sizing:border-box;}
+body{
+font-family:'Work Sans',sans-serif;
+background:#fafafa;
+color:#1a1a1a;
+overflow-x:hidden;
+position:relative;
+}
+h1,h2,h3,h4,h5,h6{
+font-family:'Playfair Display',serif;
+}
+
+/* --- White-Purple Glowing Background over Light --- */
+body::before, body::after{
+content:"";
+position:fixed;
+top:-400px;
+left:-400px;
+width:1200px;
+height:1200px;
+border-radius:50%;
+z-index:-2;
+filter:blur(200px);
+opacity:0.08;
+}
+
+body::before{
+background:radial-gradient(circle, rgba(255,51,102,0.3), rgba(245,245,245,0.1));
+animation:moveGlow1 12s infinite alternate;
+}
+
+body::after{
+background:radial-gradient(circle, rgba(255,51,102,0.2), rgba(245,245,245,0.05));
+animation:moveGlow2 14s infinite alternate-reverse;
+}
+
+@keyframes moveGlow1{
+0%{transform:translate(0,0);}
+100%{transform:translate(400px,300px);}
+}
+@keyframes moveGlow2{
+0%{transform:translate(0,0);}
+100%{transform:translate(-300px,200px);}
+}
+
+/* --- Navigation --- */
+nav{
+display:flex;
+justify-content:space-between;
+align-items:center;
+gap:20px;
+padding:15px 40px;
+background:rgba(255,255,255,0.95);
+backdrop-filter:blur(10px);
+border-bottom:1px solid #ddd;
+position:sticky;
+top:0;
+z-index:1000;
+}
+.logo{
+color:var(--gold);
+font-weight:800;
+font-size:32px;
+font-family:'Playfair Display',serif;
+white-space:nowrap;
+}
+.nav-search-container{
+flex:1;
+max-width:400px;
+}
+
+/* --- Hero Section --- */
+.hero{
+text-align:center;
+padding:60px 20px 40px 20px;
+display:flex;
+flex-direction:column;
+align-items:center;
+justify-content:center;
+position:relative;
+}
+.hero h1{
+margin-bottom:10px;
+font-size:2.5em;
+}
+.hero p{
+margin-bottom:15px;
+font-size:0.95em;
+color:#ccc;
+}
+.search-bar{
+padding:12px 20px;
+border-radius:50px;
+border:1px solid #ddd;
+outline:none;
+width:100%;
+font-size:14px;
+box-shadow:0 2px 5px rgba(0,0,0,0.08);
+transition:0.3s;
+text-align:left;
+background:white;
+color:#1a1a1a;
+}
+
+
+/* --- Products --- */
+.products{
+display:grid;
+grid-template-columns:repeat(5,1fr);
+gap:35px;
+padding:40px 60px;
+}
+.product{
+background:white;
+padding:15px;
+border-radius:15px;
+position:relative;
+transition:0.3s;
+overflow:hidden;
+border:1px solid #e0e0e0;
+}
+.product:hover{transform:translateY(-8px);box-shadow:0 0 15px var(--gold),0 0 25px var(--purple);}
+.product img{
+width:100%;
+height:200px;
+object-fit:cover;
+border-radius:10px;
+transition:0.4s;
+}
+.product:hover img{transform:scale(1.08);}
+.price{
+display:flex;
+justify-content:space-between;
+margin-top:10px;
+}
+.stock{font-size:13px;color:var(--gold);}
+.wishlist{
+position:absolute;
+top:10px;
+right:10px;
+background:black;
+color:white;
+padding:6px 10px;
+border-radius:50%;
+cursor:pointer;
+z-index:2;
+transition:0.3s;
+}
+.wishlist.liked{
+color:#ff3366;
+transform:scale(1.2);
+}
+.discount-tag{
+position:absolute;
+top:10px;
+left:10px;
+background:var(--gold);
+color:black;
+padding:5px 10px;
+border-radius:10px;
+font-weight:600;
+font-size:13px;
+z-index:2;
+box-shadow:0 0 10px var(--gold);
+}
+
+/* --- Buttons --- */
+.gold-btn{
+background:var(--gold);
+color:black;
+border:none;
+padding:8px 15px;
+border-radius:25px;
+cursor:pointer;
+transition:0.3s;
+}
+.gold-btn:hover{
+transform:scale(1.05);
+box-shadow:0 0 20px var(--gold),0 0 40px var(--white);
+}
+
+
+/* --- Cart --- */
+.cart-button{
+position:fixed;
+bottom:20px;
+right:20px;
+z-index:2000;
+padding:14px 22px;
+font-size:16px;
+border-radius:15px;
+}
+.cart{
+position:fixed;
+right:0;
+top:0;
+width:350px;
+height:100%;
+background:#ffffff;
+padding:20px;
+transform:translateX(100%);
+transition:0.4s;
+overflow:auto;
+box-shadow:-5px 0 20px rgba(0,0,0,0.1);
+}
+.cart.active{transform:translateX(0);}
+.cart-item{display:flex;justify-content:space-between;margin-bottom:10px;color:#1a1a1a;}
+.cart h2{color:var(--gold);}
+.cart h3{color:#1a1a1a;}
+
+/* --- Category Headings --- */
+.category-heading{
+font-family:'Playfair Display',serif;
+font-size:1.8em;
+color:var(--gold);
+margin-top:50px;
+margin-bottom:25px;
+padding-bottom:15px;
+border-bottom:2px solid var(--gold);
+grid-column:1/-1;
+font-weight:600;
+}
+
+/* --- Footer --- */
+footer{text-align:center;padding:30px;background:#0a0a0a;margin-top:40px;color:#ddd;}
+
+/* --- Welcome Popup --- */
+#welcomePopup{
+position:fixed;
+top:20%;
+left:50%;
+transform:translateX(-50%);
+background:rgba(255,51,102,0.95);
+color:white;
+padding:25px 40px;
+border-radius:20px;
+text-align:center;
+font-weight:600;
+box-shadow:0 10px 25px rgba(255,51,102,0.3);
+opacity:0;
+z-index:3000;
+pointer-events:none;
+animation:fadeInOut 6s forwards;
+}
+@keyframes fadeInOut{
+0%{opacity:0;transform:translateX(-50%) translateY(-20px);}
+10%{opacity:1;transform:translateX(-50%) translateY(0);}
+90%{opacity:1;transform:translateX(-50%) translateY(0);}
+100%{opacity:0;transform:translateX(-50%) translateY(-20px);}
+}
+
+
+</style>
+</head>
+<body>
+
+<div id="welcomePopup">
+<h2>💜 Welcome to VaZi Luxury!</h2>
+<p>Premium Somali fashion & amazing first order cashback!</p>
+</div>
+
+<nav>
+<div class="logo">VaZi Collections</div>
+<div class="nav-search-container">
+<input type="text" class="search-bar" placeholder="Search products..." onkeyup="searchProducts(this.value)">
+</div>
+<a href="index.html#gallery" style="text-decoration:none;color:var(--gold);font-weight:600;font-size:14px;white-space:nowrap;margin-left:auto;">← Back to VaZi</a>
+</nav>
+
+<section class="hero">
+<h1 style="color:var(--gold);">Somali Luxury Redefined</h1>
+<p style="color:#666;">Premium Cultural Fashion | Nairobi</p>
+</section>
+
+<button onclick="toggleCart()" class="gold-btn cart-button">🛒 Cart (<span id="cartCount">0</span>)</button>
+
+<section class="products" id="productList"></section>
+
+<div class="cart" id="cartPanel">
+<h2 style="color:#ffb6c1;">Checkout</h2>
+<div id="cartItems"></div>
+<h3>Total: KSH <span id="totalPrice">0</span></h3>
+<button class="gold-btn" onclick="whatsappOrder()">Order via WhatsApp</button>
+</div>
+
+<footer>© 2026 VaZi Luxury | Nairobi Kenya</footer>
+
+<script>
+// Products 105 items
+let products={
+"Dresses & Robes":[
+"Royal Blue Silk Dirac","Emerald Wedding Dirac","Gold Embroidered Dirac","Classic Cotton Baati","Traditional Guntiino",
+"Red Silk Dirac","Pink Wedding Dirac","Green Embroidered Dirac","Yellow Cotton Baati","Traditional Brown Guntiino",
+"White Khamiis","Blue Khamiis","White Khamiis Deluxe","Khamiis White Modern","Khamiis Traditional",
+"Modern Dirac Abaya","Modern Dirac Abaya Deluxe","Dirac Abaya Modern","Dirac Abaya Traditional","Dirac Abaya Premium",
+"Somali Print Kaftan","Kaftan with Somali Print","Kaftan Luxury","Kaftan Modern","Kaftan Somali",
+"Luxury African Dress","African Luxury Dress","African Print Dress","Luxury African Print Dress","African Dress Modern",
+"Purple Silk Dirac","Turquoise Wedding Dirac","Golden Dirac","Soft Cotton Baati","Traditional White Guntiino",
+"Classic Cotton Baati Deluxe","Traditional Guntiino Premium","Luxury Gold Dirac","Blue Silk Dirac","Emerald Dirac",
+"Red Dirac","Emerald Luxury Dirac","Golden Embroidered Dirac","Classic Baati Modern","Purple Dirac",
+"Wedding Dirac Pink","Embroidery Dirac","Baati Cotton Classic"
+],
+"Headgear":[
+"Luxury Khimar","Premium Khimar","Luxury Modest Khimar","Khimar Abaya Deluxe","Premium Khimar Abaya",
+"Classic White Koofiyad","White Embroidered Koofiyad","Embroidered Koofiyad","Koofiyad Deluxe","Koofiyad White",
+"Silk Turban","Silk Headscarf","Silk Wrap Turban","Silk Turban Deluxe","Silk Turban Premium"
+],
+"Bottoms":[
+"Blue Pattern Macawiis","Striped Macawiis","Patterned Macawiis","Macawiis Pattern","Macawiis Blue"
+],
+"Tops & Jackets":[
+"Somali Print Blazer","Cultural Shirt","Somali Blazer Set","Cultural Tunic","Somali Designer Blazer",
+"Traditional Shirt","Somali Blazer Premium","Cultural Shirt Deluxe","Cultural Shirt Premium","Somali Blazer Deluxe"
+],
+"Suits":[
+"Luxury Cultural Suit","Cultural Suit Deluxe","Cultural Suit Premium","Cultural Suit Luxury"
+],
+"Accessories & Ornaments":[
+"Somali Wedding Belt","Wedding Gold Belt","Wedding Silver Belt","Wedding Belt Premium","Wedding Belt Gold",
+"Cultural Jewelry Set","Jewelry Set Deluxe","Luxury Jewelry","Cultural Jewelry","Jewelry Set Luxury",
+"Handmade Sandals","Handmade Leather Sandals","Handmade Sandals Premium","Leather Sandals Luxury","Handmade Sandals Deluxe",
+"Luxury Necklace","Diamond Necklace","Gold Necklace","Necklace Premium","Luxury Necklace Gold"
+]
+};
+
+let allProductsList=[];for(let cat in products){allProductsList=allProductsList.concat(products[cat]);}
+let cart=[]; let isFirstPurchase=true;
+const list=document.getElementById("productList");
+function generateDiscount(){const discountChances=[null,null,10,15,20,25];return discountChances[Math.floor(Math.random()*discountChances.length)];}
+function generatePrice(){let price=Math.floor(Math.random()*4500 + 1000);price=Math.floor(price/100)*100;if(price>5500)price=5500;return price;}
+function isValuableItem(name){const valuableKeywords=['Wedding','Luxury','Gold','Diamond','Jewelry','Premium','Deluxe','Handmade','Silk'];return valuableKeywords.some(keyword=>name.includes(keyword));}
+function getStockDisplay(name){const isValuable=isValuableItem(name);if(isValuable){if(Math.random()<0.3){return'Limited Stock!';}else{const quantity=Math.floor(Math.random()*10)+1;return quantity+' left';}}else{const quantity=Math.floor(Math.random()*15)+3;return quantity+' left';}}
+function renderProducts(filteredProducts){let isFiltered=filteredProducts!==undefined;
+if(!isFiltered) filteredProducts=products;
+list.innerHTML="";
+let imgIndex=1;
+if(!isFiltered){Object.keys(filteredProducts).forEach(category=>{let categoryHTML=`<div class="category-heading">${category}</div>`;list.innerHTML+=categoryHTML;filteredProducts[category].forEach(name=>{let basePrice=generatePrice();let discount=generateDiscount();let discountedPrice=discount?Math.floor(basePrice*(1-discount/100)/100)*100:basePrice;let stockDisplay=getStockDisplay(name);let discountTag=discount?`<div class="discount-tag">${discount}% OFF</div>`:'';let productHTML=`
+<div class="product">
+<div class="wishlist" onclick="addToWishlist(this)">❤</div>
+${discountTag}
+<img src="images/${imgIndex}.jpg.jpeg" alt="${name}">
+<h3>${name}</h3>
+<p class="stock">${stockDisplay}</p>
+<div class="price">
+<span>KSH ${discountedPrice}</span>
+<button class="gold-btn" onclick="addToCart('${name}',${discountedPrice})">Add</button>
+</div>
+</div>`;list.innerHTML+=productHTML;imgIndex++;});});}else{filteredProducts.forEach((name,index)=>{let basePrice=generatePrice();let discount=generateDiscount();let discountedPrice=discount?Math.floor(basePrice*(1-discount/100)/100)*100:basePrice;let imgIndex=index+1;let stockDisplay=getStockDisplay(name);let discountTag=discount?`<div class="discount-tag">${discount}% OFF</div>`:'';let productHTML=`
+<div class="product">
+<div class="wishlist" onclick="addToWishlist(this)">❤</div>
+${discountTag}
+<img src="images/${imgIndex}.jpg.jpeg" alt="${name}">
+<h3>${name}</h3>
+<p class="stock">${stockDisplay}</p>
+<div class="price">
+<span>KSH ${discountedPrice}</span>
+<button class="gold-btn" onclick="addToCart('${name}',${discountedPrice})">Add</button>
+</div>
+</div>`;list.innerHTML+=productHTML;});}}
+
+// Add to cart logic
+function addToCart(name,price){
+let item=cart.find(i=>i.name===name);
+if(item){item.quantity++;}else{cart.push({name,price,quantity:1});}
+let totalItems=cart.reduce((sum,c)=>sum+c.quantity,0);
+let freeItems=Math.floor(totalItems/5);
+cart=cart.filter(c=>c.name!=="🎁 Free Gift");
+if(freeItems>0) cart.push({name:"🎁 Free Gift",price:0,quantity:freeItems});
+let total=cart.reduce((sum,c)=>sum+c.price*c.quantity,0);
+let cashback=0;
+if(isFirstPurchase && total>0){cashback=Math.floor(total*0.05/100)*100;isFirstPurchase=false;}
+updateCart(cashback);
+}
+function updateCart(cashback=0){let total=0;let area=document.getElementById("cartItems");area.innerHTML="";cart.forEach((c,i)=>{total+=c.price*c.quantity;area.innerHTML+=`<div class="cart-item"><span>${c.name} x ${c.quantity} - KSH ${c.price*c.quantity}</span><button onclick="removeItem(${i})">x</button></div>`;});document.getElementById("totalPrice").innerText=total-cashback;document.getElementById("cartCount").innerText=cart.reduce((sum,c)=>sum+c.quantity,0);}
+function removeItem(i){cart.splice(i,1);updateCart();}
+function toggleCart(){document.getElementById("cartPanel").classList.toggle("active");}
+function whatsappOrder(){if(cart.length===0){alert("Cart is empty!");return;}let orderList=cart.map(c=>`${c.name} x ${c.quantity}`).join('%0A');window.open(`https://wa.me/254725549418?text=Hello VaZi Luxury I want to order:%0A${orderList}`);}
+function addToWishlist(element){element.classList.toggle('liked');}
+function searchProducts(value){let filtered=allProductsList.filter(p=>p.toLowerCase().includes(value.toLowerCase()));renderProducts(filtered);}
+window.addEventListener("load",()=>{
+window.scrollTo(0,0);
+const popup=document.getElementById("welcomePopup");
+setTimeout(()=>{popup.style.display="none";},6000);
+// Auto-add 4 random products on load
+for(let i=0;i<4;i++){let name=allProductsList[Math.floor(Math.random()*allProductsList.length)];let price=generatePrice();addToCart(name,price);}
+renderProducts();
+});
+</script>
+</body>
+</html>

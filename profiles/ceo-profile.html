@@ -1,0 +1,363 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CEO Profile - VaZi</title>
+    <!-- Link to shared stylesheet for consistent theming -->
+    <link rel="stylesheet" href="../styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700;900&family=Work+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+<body class="profile-page ceo-profile">
+    
+    <!-- HEADER WITH BRANDING -->
+    <header class="profile-header">
+        <div class="logo">VaZi</div>
+    </header>
+
+    <!-- PROFILE CONTENT CONTAINER -->
+    <div class="profile-container">
+        <div class="profile-main">
+            
+            <!-- ==========================================
+                 IMAGE SECTION
+                 COLLABORATOR INSTRUCTIONS:
+                 - Replace the background gradient in the .profile-image div with an actual image
+                 - Method 1: Add inline style: <div class="profile-image" style="background-image: url('path/to/image.jpg'); background-size: cover; background-position: center;">
+                 - Method 2: Upload image to /profiles/images/ folder and reference it
+                 - Recommended image size: 1200x600px minimum
+                 ========================================== -->
+            <div class="profile-image-wrapper">
+                <div class="profile-image-border"></div>
+                <div class="profile-image" style="background-image: url('ceo.png'); background-size: cover; background-position: center;"></div>
+                    <!-- INSERT CEO IMAGE HERE already inserted-->
+                </div>
+            </div>
+
+            <!-- ==========================================
+                 NAME SECTION
+                 COLLABORATOR INSTRUCTIONS:
+                 - Replace "CEO Name Here" with the actual CEO's full name
+                 - Keep the <h1> tag for SEO and accessibility
+                 ========================================== -->
+            <h1 class="profile-name">
+                Jimale Nooor Mohamed
+            </h1>
+
+            <!-- DECORATIVE ACCENT LINE -->
+            <div class="name-accent"></div>
+
+            <!-- ==========================================
+                 ROLE/TITLE SECTION
+                 COLLABORATOR INSTRUCTIONS:
+                 - Replace with official title
+                 - Examples: "Chief Executive Officer & Founder", "CEO & Creative Director"
+                 ========================================== -->
+            <p class="profile-role">
+                Chief Executive Officer & Founder
+            </p>
+
+            <!-- ==========================================
+                 BIOGRAPHY SECTION
+                 COLLABORATOR INSTRUCTIONS:
+                 - Add multiple <p> tags for paragraphs
+                 - Keep it professional but personable
+                 - Suggested length: 3-5 paragraphs
+                 - Include: Background, Vision, Leadership style, Personal touch
+                 ========================================== -->
+            <div class="profile-bio">
+                <!-- INSERT CEO BIOGRAPHY HERE -->
+                <h2>Bio</h2>
+                <p>Born and raised in the dynamic commercial district of Eastleigh, Nairobi, Jimale Mohamed Nooor developed an early understanding of trade, textiles, and the rhythm of retail. Surrounded by one of Kenya’s most vibrant marketplaces, he learned how global fashion trends intersect with local entrepreneurship.</p><br>
+                <p>The vision for VaZi emerged from a bold ambition — to transform the raw commercial energy of Eastleigh into a refined, premium fashion experience. VaZi was built to bridge tradition and modern elegance, offering curated style for Nairobi’s ambitious and upwardly mobile generation.</p><br>
+                <p>As a leader, Jimale believes in agility, authenticity, and proximity to the customer. He maintains that staying connected to the street-level pulse of the city is the key to building a brand that remains relevant and respected.</p><br>
+                <p>Beyond VaZi, Jimale actively mentors emerging entrepreneurs within the Eastleigh business ecosystem, advocating for innovation, professionalism, and global competitiveness in Kenya’s fashion industry.</p>
+            
+            </div>
+
+            <!-- ==========================================
+                 ADDITIONAL SECTIONS (OPTIONAL)
+                 COLLABORATOR INSTRUCTIONS:
+                 - Uncomment and fill these sections as needed
+                 - Add as many sections as relevant
+                 ========================================== -->
+            
+            <!-- EDUCATION SECTION -->
+            <!--
+            <div class="profile-section">
+                <h3>Education</h3>
+                <ul>
+                    <li>Degree, University Name, Year</li>
+                    <li>Degree, University Name, Year</li>
+                </ul>
+            </div>
+            -->
+
+            <!-- CAREER HIGHLIGHTS SECTION -->
+            <!--
+            <div class="profile-section">
+                <h3>Career Highlights</h3>
+                <ul>
+                    <li>Achievement or milestone</li>
+                    <li>Achievement or milestone</li>
+                    <li>Achievement or milestone</li>
+                </ul>
+            </div>
+            -->
+
+            <!-- VISION STATEMENT SECTION -->
+            <!--
+            <div class="profile-section">
+                <h3>Vision for VaZi</h3>
+                <p>Your vision statement here...</p>
+            </div>
+            -->
+
+            <!-- AWARDS & RECOGNITION SECTION -->
+            <!--
+            <div class="profile-section">
+                <h3>Awards & Recognition</h3>
+                <ul>
+                    <li>Award Name, Year</li>
+                    <li>Award Name, Year</li>
+                </ul>
+            </div>
+            -->
+
+            <!-- PERSONAL INTERESTS SECTION -->
+            <!--
+            <div class="profile-section">
+                <h3>Beyond Work</h3>
+                <p>Personal interests, hobbies, or community involvement...</p>
+            </div>
+            -->
+
+            <!-- BACK TO HOME LINK -->
+            <a href="../index.html" class="back-link">← Back to VaZi Home</a>
+
+        </div>
+    </div>
+
+    <!-- ==========================================
+         COLLABORATOR NOTES:
+         
+         FILE STRUCTURE:
+         - This file should remain in /profiles/ folder
+         - All image paths should be relative to this file
+         - The ../styles.css link maintains theme consistency
+         
+         STYLING NOTES:
+         - CEO profile has enhanced dark theme (see .ceo-profile class in styles.css)
+         - Do NOT modify CSS classes unless absolutely necessary
+         - To change colors globally, edit :root variables in styles.css
+         
+         CONTENT GUIDELINES:
+         - Keep tone professional yet personable
+         - Use clear, concise language
+         - Proofread for spelling and grammar
+         - Ensure all information is accurate and up-to-date
+         
+         TESTING:
+         - After adding content, open this file in a browser
+         - Check that images load correctly
+         - Verify the "Back to VaZi Home" link works
+         - Test on mobile devices for responsiveness
+         ========================================== -->
+
+    <style>
+        /* ===== SMOOTH ENTRANCE ANIMATIONS ===== */
+        @keyframes fadeInDown {
+            from {
+                opacity: 0;
+                transform: translateY(-20px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(20px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        @keyframes lineGrow {
+            from {
+                width: 0;
+                opacity: 0;
+            }
+            to {
+                width: 100%;
+                opacity: 1;
+            }
+        }
+
+        /* ===== PROFILE IMAGE ENHANCEMENTS ===== */
+        .profile-image-wrapper {
+            position: relative;
+            overflow: hidden;
+            margin-bottom: 3rem;
+            animation: fadeInUp 0.8s ease-out;
+        }
+
+        .profile-image {
+            transition: transform 0.6s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+
+        .profile-image-wrapper:hover .profile-image {
+            transform: scale(1.02);
+        }
+
+        .profile-image-border {
+            position: absolute;
+            inset: 0;
+            border: 2px solid var(--accent-color);
+            opacity: 0;
+            animation: fadeInUp 0.8s ease-out 0.2s forwards;
+            pointer-events: none;
+            z-index: 1;
+        }
+
+        /* ===== NAME & ROLE STYLING ===== */
+        .profile-name {
+            animation: fadeInDown 0.7s ease-out;
+            letter-spacing: -0.5px;
+        }
+
+        .name-accent {
+            height: 2px;
+            background: var(--accent-color);
+            width: 60px;
+            margin: 1rem 0 2rem 0;
+            animation: lineGrow 0.8s ease-out 0.3s forwards;
+            opacity: 0;
+        }
+
+        .profile-role {
+            font-size: 0.95rem;
+            animation: fadeInUp 0.7s ease-out 0.2s forwards;
+            opacity: 0;
+            color: var(--text-secondary);
+            text-transform: uppercase;
+            letter-spacing: 0.15em;
+            font-weight: 600;
+        }
+
+        /* ===== BIO SECTION ===== */
+        .profile-bio {
+            animation: fadeInUp 0.8s ease-out 0.3s forwards;
+            opacity: 0;
+        }
+
+        .profile-bio h2 {
+            font-size: 2rem;
+            margin-bottom: 2rem;
+            position: relative;
+            display: inline-block;
+        }
+
+        .profile-bio h2::after {
+            content: '';
+            position: absolute;
+            bottom: -8px;
+            left: 0;
+            width: 40px;
+            height: 2px;
+            background: var(--accent-color);
+        }
+
+        .profile-bio p {
+            font-size: 1.05rem;
+            line-height: 1.8;
+            margin-bottom: 1.5rem;
+            color: white;
+            opacity: 0.55;
+            transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+            cursor: pointer;
+            position: relative;
+            z-index: 1;
+        }
+
+        .profile-bio p:hover {
+            opacity: 1;
+            color: white;
+            transform: scale(1.05);
+            z-index: 10;
+        }
+
+        .profile-bio p:hover ~ p,
+        .profile-bio p:has(+ :hover) {
+            opacity: 0.25;
+        }
+
+        /* ===== BACK LINK STYLE ===== */
+        .back-link {
+            display: inline-block;
+            margin-top: 3rem;
+            padding: 0.75rem 1.5rem;
+            color: var(--accent-color);
+            border: 1px solid var(--accent-color);
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 0.9rem;
+            transition: all 0.3s ease;
+            animation: fadeInUp 0.7s ease-out 0.4s forwards;
+            opacity: 0;
+        }
+
+        .back-link:hover {
+            background: var(--accent-color);
+            color: white;
+            transform: translateX(-4px);
+        }
+
+        /* ===== SMOOTH SCROLL ===== */
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            animation: fadeInUp 0.6s ease-out;
+        }
+    </style>
+
+    <script>
+        // Enhanced text hover interaction
+        document.addEventListener('DOMContentLoaded', () => {
+            window.scrollTo(0, 0);
+            
+            // Add hover effects to bio paragraphs
+            const bioParagraphs = document.querySelectorAll('.profile-bio p');
+            
+            bioParagraphs.forEach(paragraph => {
+                paragraph.addEventListener('mouseenter', function() {
+                    // Fade all paragraphs and highlight this one
+                    bioParagraphs.forEach(p => {
+                        if (p !== this) {
+                            p.style.opacity = '0.25';
+                        } else {
+                            p.style.opacity = '1';
+                        }
+                    });
+                });
+                
+                paragraph.addEventListener('mouseleave', function() {
+                    // Reset all paragraphs to initial opacity
+                    bioParagraphs.forEach(p => {
+                        p.style.opacity = '0.55';
+                    });
+                });
+            });
+        });
+    </script>
+</body>
+</html>
